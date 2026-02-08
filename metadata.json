@@ -1,0 +1,5 @@
+{
+  "name": "Next.js Mongo Configurator",
+  "description": "A developer tool to generate secure, production-ready MongoDB connection code for Next.js applications, including connection pooling and environment setup.",
+  "requestFramePermissions": []
+}
